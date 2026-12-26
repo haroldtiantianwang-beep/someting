@@ -52,7 +52,7 @@ public final class ModItems {
                         Attributes.ATTACK_DAMAGE,
                         new AttributeModifier(
                                 Item.BASE_ATTACK_DAMAGE_ID,
-                                8.0, // Base damage 9 (1 player + 8)
+                                8.0,
                                 AttributeModifier.Operation.ADD_VALUE
                         ),
                         EquipmentSlotGroup.MAINHAND
@@ -61,7 +61,7 @@ public final class ModItems {
                         Attributes.ATTACK_SPEED,
                         new AttributeModifier(
                                 Item.BASE_ATTACK_SPEED_ID,
-                                -3.1, // Attack speed 0.9/s (heavy polearm rhythm)
+                                -3.1,
                                 AttributeModifier.Operation.ADD_VALUE
                         ),
                         EquipmentSlotGroup.MAINHAND
@@ -79,7 +79,8 @@ public final class ModItems {
                 .component(DataComponents.WEAPON, new Weapon(1, 0.0F))
                 .component(DataComponents.ATTACK_RANGE, new AttackRange(2.0F, 4.5F, 2.0F, 6.5F, 0.125F, 0.5F))
                 .component(DataComponents.MINIMUM_ATTACK_CHARGE, 1.0F)
-                .component(DataComponents.SWING_ANIMATION, new SwingAnimation(SwingAnimationType.STAB, 6))
+                .component(DataComponents.ATTACK_ANIMATION, new SwingAnimation(SwingAnimationType.STAB, 6))
+                .component(DataComponents.INTERACT_ANIMATION, new SwingAnimation(SwingAnimationType.STAB, 6))
                 .component(DataComponents.USE_EFFECTS, new UseEffects(true, false, 1.0F))
                 .component(DataComponents.PIERCING_WEAPON, new PiercingWeapon(
                         true,
@@ -88,13 +89,13 @@ public final class ModItems {
                         Optional.of(SoundEvents.SPEAR_HIT)
                 ))
                 .component(DataComponents.KINETIC_WEAPON, new KineticWeapon(
-                        10, // contact_cooldown_ticks
-                        0,  // delay_ticks
-                        Optional.of(KineticWeapon.Condition.ofAttackerSpeed(60, 10.0F)),
-                        Optional.of(KineticWeapon.Condition.ofAttackerSpeed(90, 5.0F)),
-                        Optional.of(KineticWeapon.Condition.ofRelativeSpeed(120, 4.0F)),
-                        0.38F, // forward_movement
-                        1.2F,  // damage_multiplier (higher than Netherite Spear)
+                        10,
+                        0,
+                        KineticWeapon.Condition.ofAttackerSpeed(60, 10.0F),
+                        KineticWeapon.Condition.ofAttackerSpeed(90, 5.0F),
+                        KineticWeapon.Condition.ofRelativeSpeed(120, 4.0F),
+                        0.38F,
+                        1.2F,
                         Optional.of(SoundEvents.SPEAR_USE),
                         Optional.of(SoundEvents.SPEAR_HIT)
                 ));
@@ -136,6 +137,5 @@ public final class ModItems {
     }
 
     public static void initialize() {
-        // Trigger static field initialization
     }
 }

@@ -96,4 +96,46 @@ public final class ModItems {
                         KineticWeapon.Condition.ofRelativeSpeed(120, 4.0F),
                         0.38F,
                         1.2F,
-                        Optional.of(SoundEvents.SPE
+                        Optional.of(SoundEvents.SPEAR_USE),
+                        Optional.of(SoundEvents.SPEAR_HIT)
+                ));
+    }
+
+    private static SmithingTemplateItem createHeavyUpgradeTemplate(Item.Properties properties) {
+        Component appliesTo = Component.translatable(
+                Util.makeDescriptionId("item", id("smithing_template.heavy_upgrade.applies_to"))
+        ).withStyle(ChatFormatting.BLUE);
+        Component ingredients = Component.translatable(
+                Util.makeDescriptionId("item", id("smithing_template.heavy_upgrade.ingredients"))
+        ).withStyle(ChatFormatting.BLUE);
+        Component baseSlotDesc = Component.translatable(
+                Util.makeDescriptionId("item", id("smithing_template.heavy_upgrade.base_slot_description"))
+        );
+        Component additionsSlotDesc = Component.translatable(
+                Util.makeDescriptionId("item", id("smithing_template.heavy_upgrade.additions_slot_description"))
+        );
+
+        return new SmithingTemplateItem(
+                appliesTo,
+                ingredients,
+                baseSlotDesc,
+                additionsSlotDesc,
+                List.of(Identifier.withDefaultNamespace("container/slot/sword")),
+                List.of(Identifier.withDefaultNamespace("container/slot/ingot")),
+                properties
+        );
+    }
+
+    public static Identifier id(String path) {
+        return Identifier.fromNamespaceAndPath(HeavySpearMod.MOD_ID, path);
+    }
+
+    private static Item register(String name, Function<Item.Properties, Item> factory, Item.Properties properties) {
+        ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, id(name));
+        Item item = factory.apply(properties.setId(key));
+        return Registry.register(BuiltInRegistries.ITEM, key, item);
+    }
+
+    public static void initialize() {
+    }
+}

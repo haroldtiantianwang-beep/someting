@@ -1,0 +1,10 @@
+{
+  "item.heavyspear.heavy_spear": "重矛",
+  "item.heavyspear.heavy_spear.desc.1": "重锤与矛的结合体，适配两者所有附魔",
+  "item.heavyspear.heavy_spear.desc.2": "下落≧3格或鞘翅俯冲攻击时触发风爆",
+  "item.heavyspear.heavy_upgrade_smithing_template": "沉重模板",
+  "item.heavyspear.smithing_template.heavy_upgrade.applies_to": "下界合金矛",
+  "item.heavyspear.smithing_template.heavy_upgrade.ingredients": "沉重核心",
+  "item.heavyspear.smithing_template.heavy_upgrade.base_slot_description": "放入下界合金矛",
+  "item.heavyspear.smithing_template.heavy_upgrade.additions_slot_description": "放入沉重核心"
+}

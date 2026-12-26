@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:diamond",
+    "B": "minecraft:breeze_rod",
+    "C": "minecraft:tuff_bricks"
+  },
+  "pattern": [
+    "DBD",
+    "DCD",
+    "DDD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "heavyspear:heavy_upgrade_smithing_template"
+  }
+}

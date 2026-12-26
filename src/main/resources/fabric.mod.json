@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "heavyspear",
+  "version": "${version}",
+  "name": "Heavy Spear (重矛)",
+  "description": "Adds the Heavy Spear (重矛) — a hybrid of the Mace and Spear — crafted in a Smithing Table with a Heavy Upgrade Template, Netherite Spear, and Heavy Core. Supports all Mace and Spear enchantments and triggers Wind Burst when diving with an Elytra or falling >= 3 blocks.",
+  "authors": [
+    "Heavy Spear Developer"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/heavyspear/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.heavyspear.HeavySpearMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

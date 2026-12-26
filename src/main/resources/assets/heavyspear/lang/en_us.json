@@ -1,0 +1,10 @@
+{
+  "item.heavyspear.heavy_spear": "Heavy Spear",
+  "item.heavyspear.heavy_spear.desc.1": "A fusion of Mace and Spear — accepts all their enchantments",
+  "item.heavyspear.heavy_spear.desc.2": "Triggers Wind Burst on falls >= 3 blocks or Elytra dives",
+  "item.heavyspear.heavy_upgrade_smithing_template": "Heavy Upgrade",
+  "item.heavyspear.smithing_template.heavy_upgrade.applies_to": "Netherite Spear",
+  "item.heavyspear.smithing_template.heavy_upgrade.ingredients": "Heavy Core",
+  "item.heavyspear.smithing_template.heavy_upgrade.base_slot_description": "Add a Netherite Spear",
+  "item.heavyspear.smithing_template.heavy_upgrade.additions_slot_description": "Add a Heavy Core"
+}
